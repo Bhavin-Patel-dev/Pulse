@@ -8,5 +8,5 @@ A React + TypeScript dashboard styled with vanilla-extract (zero-runtime CSS-in-
 - ⏳ Phase 3: `recipe()` variants, Sprinkles
 
 ## Run locally
-npm install
-npm run dev
+`npm install`
+`npm run dev`
